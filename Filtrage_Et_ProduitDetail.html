@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Marques · Pièces — KSY Auto Market</title>
+<link rel="stylesheet" href="Filtrage_Et_ProduitDetail.css">
+</head>
+<body>
+
+<header>
+  <div class="container" role="banner">
+    <!-- LOGO inline SVG: pneu + clé + texte -->
+    <a class="logo" href="index.html" aria-label="KSY Auto Market - accueil">
+      <div class="brand-mark">KSY</div>
+      <div>
+        <span class="brand">KSY Auto <strong style="color:white">Market</strong></span>
+        <small>Pièces & accessoires — Auto / Moto</small>
+      </div>
+    </a>
+    <!-- Search 
+    <div class="search-bar" role="search" aria-label="Recherche produits">
+      <input type="search" placeholder="Rechercher une pièce, référence ou modèle (ex : embrayage, 307, 12345)" aria-label="Recherche" />
+      <button class="search-btn" aria-label="Lancer la recherche">Rechercher</button>
+    </div> -->
+    <!-- Desktop nav links -->
+    <ul class="nav-links" role="navigation" aria-label="Menu principal">
+      <li><a href="index.html" title="Accueil">Accueil</a></li>
+      <li><a href="categorie.html" title="Catalogue">Catalogue</a></li>
+      <li><a href="Promo_Et_Actus.html" title="Promotions">Promotions</a></li>
+      <li><a href="Contact.html" title="Contact">Contact</a></li>
+    </ul>
+    <!-- User & Cart actions -->
+    <div class="user-actions">
+      <!-- Compte -->
+      <a class="icon-btn" href="#" title="Mon compte" aria-label="Mon compte">
+        <!-- user svg -->
+        <svg class="icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true">
+          <circle cx="12" cy="8" r="3.2" fill="#FFD24A"/>
+          <path d="M4 20c0-4 4-7 8-7s8 3 8 7" fill="#ffffff" opacity="0.12"/>
+        </svg>
+      </a>
+      <!-- Panier -->
+      <a class="icon-btn cart-count" href="panier.html" title="Panier" aria-label="Voir le panier">
+        <!-- panier svg plus roues -->
+        <svg class="icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M3 3h2l1.6 9.6A2 2 0 0 0 8.6 15h8.8a2 2 0 0 0 2-1.6L21 6H6" fill="#FFD24A"/>
+          <circle cx="9" cy="19" r="1.6" fill="#0b1330"/>
+          <circle cx="18" cy="19" r="1.6" fill="#0b1330"/>
+          <path d="M16 6H6" stroke="#0b1330" stroke-width="0.8" opacity="0.12"/>
+        </svg>
+        <span class="cart-badge" id="cart-badge">0</span>
+      </a>
+         <!-- ====== NOUVEAU : Icône cœur (Favoris) ====== -->
+        <a class="icon-btn favorite-btn" href="#" title="Produits aimés" aria-label="Produits aimés" role="button">
+          <!-- SVG cœur inline - style contrôlable par CSS -->
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <path d="M12.1 21.35l-1.1-1.02C5.14 15.24 2 12.39 2 8.91 2 6.21 4.21 4 6.91 4c1.54 0 3.04.7 4.09 1.81C11.05 4.7 12.55 4 14.09 4 16.79 4 19 6.21 19 8.91c0 3.48-3.14 6.33-8.99 11.42l-1.91 1.12z"/>
+          </svg>
+        </a>
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<div class="wrap">
+  <!-- Barre de recherche (sans header) 
+  <div class="search-bar" role="search" aria-label="Recherche marques">
+    <div class="search-box" style="width:100%;max-width:900px;">
+      <input id="searchInput" type="text" placeholder="🔎 Rechercher une marque (ex: Toyota, BMW)..." aria-label="Recherche marque"/>
+      <button id="searchBtn" aria-label="Lancer recherche">Rechercher</button>
+    </div>
+  </div> -->
+  <p class="intro">Choisissez une lettre à gauche pour afficher les marques correspondantes. Cliquez sur une marque pour afficher la fiche produit complète (sans rechargement).</p>
+  <div class="layout" aria-live="polite">
+    <!-- LETTERS -->
+    <nav class="letters" aria-label="Filtrage par lettre">
+      <!-- JS injectera les boutons A→Z ici -->
+    </nav>
+
+    <!-- CONTENT -->
+    <main class="content" id="mainContent">
+      <!-- Placeholder: marques (grid) -->
+      <div id="brandsWrapper">
+        <div class="brands-grid" id="brandsGrid" aria-label="Liste des marques">
+          <!-- JS injecte brand cards -->
+        </div>
+      </div>
+      
+      <!-- Product detail placeholder -->
+      <div id="productWrapper" style="display:none">
+        <!-- Banner will be injected -->
+        <div id="brandBanner" class="brand-banner" style="display:none"></div>
+        <div id="productDetailArea"></div>
+      </div>
+
+
+    </main>
+  </div>
+</div>
+
+<footer class="main-footer">
+  <div class="footer-links">
+    <a href="index.html">Accueil</a>
+    <a href="categorie.html">Catalogue</a>
+    <a href="Promo_Et_Actus.html">Promotions</a>
+    <a href="Contact.html">Contact</a>
+    <a href="#">Mon compte</a>
+  </div>
+</footer>
+<div class="social-media">
+  <a href="https://www.facebook.com/profile.php?id=61579639764073" target="_blank"><img src="facebook (6).png" alt="Facebook"></a>
+  <a href="https://www.instagram.com/ksymarket?igsh=MThrMnZiczY0bmk4Zw==" target="_blank"><img src="instagram (2).png" alt="Instagram"></a>
+</div>
+<div class="legal-info">
+  <p>&copy; 2025 KSY Auto Market. Tous droits réservés. Mentions légales et politique de confidentialité.</p>
+</div>
+</main>
+
+<script src="Filtrage_Et_ProduitDetail.js"></script>
+</body>
+</html>

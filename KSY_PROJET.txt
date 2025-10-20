@@ -1,0 +1,312 @@
+//SOCLE HEADER HTML
+
+<header>
+  <div class="container" role="banner">
+    <!-- LOGO inline SVG: pneu + clé + texte -->
+    <a class="logo" href="index.html" aria-label="KSY Auto Market - accueil">
+      <svg width="60" height="60" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- pneu -->
+        <circle cx="22" cy="32" r="14" fill="#0f2447" />
+        <circle cx="22" cy="32" r="10" fill="#0b1330" />
+        <circle cx="22" cy="32" r="5" fill="#ffd24a" />
+        <!-- motif pneu (simple) -->
+        <g fill="#0f2447" transform="translate(0,-2)">
+          <rect x="11" y="14" width="2" height="6" rx="1" transform="rotate(-20 12 17)"/>
+          <rect x="15" y="12" width="2" height="6" rx="1" transform="rotate(-40 16 15)"/>
+          <rect x="27" y="12" width="2" height="6" rx="1" transform="rotate(40 28 15)"/>
+          <rect x="31" y="14" width="2" height="6" rx="1" transform="rotate(20 32 17)"/>
+        </g>
+        <!-- clé à molette -->
+        <path d="M44 20c3-3 7-2 9 0 2 2 2 6 0 9l-6 6-6-6 3-3c1-1 1-3-1-5-2-2-4-1-5 0l-3 3-6-6 6-6 6 6 3-3z"
+              fill="#FFD24A" transform="translate(-2,4) scale(0.9)"/>
+      </svg>
+      <div>
+        <span class="brand">KSY Auto <strong style="color:white">Market</strong></span>
+        <small>Pièces & accessoires — Auto / Moto</small>
+      </div>
+    </a>
+    <!-- Search -->
+    <div class="search-bar" role="search" aria-label="Recherche produits">
+      <input type="search" placeholder="Rechercher une pièce, référence ou modèle (ex : embrayage, 307, 12345)" aria-label="Recherche" />
+      <button class="search-btn" aria-label="Lancer la recherche">Rechercher</button>
+    </div>
+    <!-- Desktop nav links -->
+    <ul class="nav-links" role="navigation" aria-label="Menu principal">
+      <li><a href="categorie.html" title="Catalogue">Catalogue</a></li>
+      <li><a href="Promo_Et_Actus.html" title="Promotions">Promotions</a></li>
+      <li><a href="Filtrage_Et_ProduitDetail.html" title="Produits">Produits</a></li>
+      <li><a href="Contact.html" title="Contact">Contact</a></li>
+    </ul>
+    <!-- User & Cart actions -->
+    <div class="user-actions">
+      <!-- Compte -->
+      <a class="icon-btn" href="#" title="Mon compte" aria-label="Mon compte">
+        <!-- user svg -->
+        <svg class="icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true">
+          <circle cx="12" cy="8" r="3.2" fill="#FFD24A"/>
+          <path d="M4 20c0-4 4-7 8-7s8 3 8 7" fill="#ffffff" opacity="0.12"/>
+        </svg>
+      </a>
+      <!-- Panier -->
+      <a class="icon-btn cart-count" href="#" title="Panier" aria-label="Voir le panier">
+        <!-- panier svg plus roues -->
+        <svg class="icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M3 3h2l1.6 9.6A2 2 0 0 0 8.6 15h8.8a2 2 0 0 0 2-1.6L21 6H6" fill="#FFD24A"/>
+          <circle cx="9" cy="19" r="1.6" fill="#0b1330"/>
+          <circle cx="18" cy="19" r="1.6" fill="#0b1330"/>
+          <path d="M16 6H6" stroke="#0b1330" stroke-width="0.8" opacity="0.12"/>
+        </svg>
+        <span class="cart-badge" id="cart-badge">0</span>
+      </a>
+         <!-- ====== NOUVEAU : Icône cœur (Favoris) ====== -->
+        <a class="icon-btn favorite-btn" href="Avis_Notation_Client.html" title="Produits aimés" aria-label="Produits aimés" role="button">
+          <!-- SVG cœur inline - style contrôlable par CSS -->
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <path d="M12.1 21.35l-1.1-1.02C5.14 15.24 2 12.39 2 8.91 2 6.21 4.21 4 6.91 4c1.54 0 3.04.7 4.09 1.81C11.05 4.7 12.55 4 14.09 4 16.79 4 19 6.21 19 8.91c0 3.48-3.14 6.33-8.99 11.42l-1.91 1.12z"/>
+          </svg>
+        </a>
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+//SOCLE BODY ET HEADER CSS
+ /* Thème */
+  :root{
+    --blue: #1E3A8A;        /* bleu KSY */
+    --yellow: #FFD24A;      /* accent jaune (douce) */
+    --blue-contrast: #0f2a5a;
+    --bg: #f6f8fb;
+    --text: #0b1330;
+    --max-width: 1200px;
+  }
+  /* Reset & body */
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color:var(--text);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    line-height:1.4;
+  }
+  /* Header */
+  header{
+    background: linear-gradient(180deg, var(--blue), var(--blue-contrast));
+    color:var(--yellow);
+    position:sticky;
+    top:0;
+    z-index:1200;
+    box-shadow: 0 6px 18px rgba(8,15,40,0.15);
+  }
+  .container{
+    max-width:var(--max-width);
+    margin:0 auto;
+    padding:12px 20px;
+    display:flex;
+    align-items:center;
+    gap:20px;
+    justify-content:space-between;
+    flex-wrap:wrap;
+  }
+  /* Logo */
+  .logo {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+    color:var(--yellow);
+  }
+  .logo svg{display:block}
+  .logo .brand {
+    font-weight:700;
+    font-size:20px;
+    letter-spacing:0.2px;
+    line-height:1;
+  }
+  .logo .brand small{
+    display:block;
+    font-size:11px;
+    font-weight:600;
+    color:rgba(255,242,179,0.95);
+    margin-top:2px;
+  }
+  /* Search */
+  .search-bar{
+    display:flex;
+    align-items:center;
+    flex:1 1 420px;
+    min-width:220px;
+    gap:0;
+    background: rgba(255,255,255,0.95);
+    padding:4px;
+    border-radius:8px;
+    box-shadow: 0 3px 10px rgba(2,6,23,0.08);
+    overflow:hidden;
+  }
+  .search-bar input{
+    flex:1;
+    border:0;
+    padding:10px 12px;
+    font-size:14px;
+    outline:none;
+    color:var(--blue-contrast);
+    background:transparent;
+  }
+  .search-bar input::placeholder{ color:#96a0c4; }
+  .search-bar .search-btn{
+    background:var(--yellow);
+    border:0;
+    padding:10px 14px;
+    cursor:pointer;
+    font-weight:700;
+    color:var(--blue);
+    border-radius:6px;
+    margin:4px;
+  }
+  .search-bar .search-btn:active{ transform:translateY(1px) }
+  /* Nav links */
+  .nav-links{
+    display:flex;
+    gap:18px;
+    list-style:none;
+    margin:0;
+    padding:0 10px;
+    align-items:center;
+  }
+  .nav-links a{
+    color: rgba(255, 242, 179, 0.95);
+    text-decoration:none;
+    font-weight:600;
+    padding:8px 10px;
+    border-radius:8px;
+    transition: background .18s, color .18s, transform .12s;
+  }
+  .nav-links a:hover{
+    background: rgba(255,255,255,0.06);
+    transform:translateY(-2px);
+  }
+  /* User actions (icons) */
+  .user-actions{
+    display:flex;
+    align-items:center;
+    gap:18px;                         /* espace entre icônes (augmenté) */
+  }
+  .icon-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    padding:8px;
+    min-width:44px;                  /* bonne taille tactile */
+    min-height:44px;
+    border-radius:10px;
+    background:transparent;
+    color:var(--yellow);
+    text-decoration:none;
+  }
+  .icon-btn:hover{
+    background: rgba(255,255,255,0.06);
+  }
+  .icon-svg{ width:26px; height:26px; display:block; }
+  .cart-count{
+    position:relative;
+    display:inline-block;
+  }
+  .cart-badge{
+    position:absolute;
+    top:-6px;
+    right:-6px;
+    background:var(--yellow);
+    color:var(--blue);
+    padding:3px 6px;
+    font-size:12px;
+    font-weight:800;
+    border-radius:999px;
+    box-shadow:0 2px 6px rgba(2,6,23,0.12);
+    min-width:20px;
+    text-align:center;
+  }
+  /* Hamburger */
+  .hamburger{
+    display:none;
+    width:44px;
+    height:44px;
+    align-items:center;
+    justify-content:center;
+    border-radius:8px;
+    background:transparent;
+    cursor:pointer;
+  }
+  .hamburger .bar{
+    width:22px;
+    height:2px;
+    background:var(--yellow);
+    display:block;
+    margin:3px 0;
+    border-radius:2px;
+  }
+
+ /* ======= STYLE pour l'icône cœur ======= */
+    .favorite-btn svg{ width:24px; height:24px; display:block; fill: var(--yellow); transition: transform .18s, fill .18s, opacity .12s; opacity:0.95; }
+    .favorite-btn:hover{ transform:translateY(-3px); background: rgba(255,255,255,0.06); }
+    .favorite-btn.fav-active svg{ fill: #ef4444; /* rouge vif */ transform:scale(1.05); opacity:1; }
+    .favorite-btn:focus{ outline: 2px solid rgba(255,242,74,0.25); box-shadow: 0 0 0 4px rgba(30,58,138,0.06); border-radius:8px;}
+  /* Responsive behaviour */
+  @media (max-width: 992px){
+    .container{padding:10px 16px}
+    .nav-links{
+      display:none;
+      width:100%;
+      flex-direction:column;
+      gap:0;
+      margin-top:10px;
+      background:linear-gradient(180deg,var(--blue),var(--blue-contrast));
+      padding:8px;
+      border-radius:8px;
+    }
+    .nav-links a{
+      display:block;
+      padding:12px 14px;
+      border-radius:6px;
+      color: white;
+    }
+    .nav-links.show{ display:flex; }
+    .search-bar{ order:3; width:100%; margin-top:8px; }
+    .hamburger{ display:flex; }
+    .user-actions{ gap:14px; } /* mobile slightly reduced but still comfortable */
+  }
+  /* small visual helpers for demo page body below header */
+  main{ padding:28px 20px; max-width:var(--max-width); margin: 0 auto;}
+  .placeholder{ background:#fff; border-radius:8px; padding:18px; box-shadow:0 8px 28px rgba(8,15,40,0.06)}
+
+//SOCLE JAVASCRIPT
+
+  // Hamburger toggle
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.querySelector('.nav-links');
+  hamburger.addEventListener('click', () => {
+    const shown = navLinks.classList.toggle('show');
+    hamburger.setAttribute('aria-expanded', shown ? 'true' : 'false');
+  });
+  // Simple cart counter demo (à remplacer par ton backend)
+  let cartCount = 0;
+  const badge = document.getElementById('cart-badge');
+  function updateBadge(){
+    badge.textContent = cartCount;
+    // petit effet
+    badge.animate([{ transform:'scale(1.0)' }, { transform:'scale(1.15)' }, { transform:'scale(1.0)' }], { duration:180, easing:'ease-out' });
+  }
+  function addToCart(){ cartCount++; updateBadge(); }
+//  document.getElementById('simulate').addEventListener('click', addToCart);
+
+
+
+ 

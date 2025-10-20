@@ -1,0 +1,45 @@
+KSY auto Market
+Cahier des charges – KSY AUTO MARKET
+1️⃣ Présentation du projet
+Nom du projet : KSY AUTO MARKET
+Objectif : Créer une marketplace en ligne pour la vente de pièces détachées neuves et d’occasion, ainsi que d’accessoires automobiles au Sénégal.
+Public cible : propriétaires de véhicules, garages, mécaniciens et revendeurs professionnels.
+2️⃣ Fonctionnalités principales
+Front-office (utilisateurs) :
+- Page d’accueil avec présentation claire et catégories.
+- Catalogue produits avec recherche par référence OEM, marque, modèle, année, motorisation.
+- Filtres (neuf/occasion, diesel/essence, prix, localisation du vendeur).
+- Fiche produit détaillée : photos, description, compatibilité, prix, vendeur.
+- Panier et paiement en ligne : Wave, Orange Money, carte bancaire, PayPal.
+- Gestion de compte utilisateur : historique des commandes, suivi de livraison.
+- Système d’avis et de notation.
+- Blog/Actualités : conseils d’entretien auto et nouveautés.
+Back-office (administration) :
+- Gestion des vendeurs et du catalogue.
+- Gestion des commandes et paiements.
+- Rapports et statistiques (ventes, trafic, stocks).
+Espace vendeur :
+- Inscription/connexion vendeur.
+- Ajout et gestion des produits (stock, prix, photos).
+- Suivi des commandes et paiements.
+- Outils de communication avec les clients.
+3️⃣ Exigences techniques
+- Technologie : Shopify, WooCommerce (WordPress) ou PrestaShop selon le budget et l’expertise.
+- Responsive : optimisé pour smartphones, tablettes et ordinateurs.
+- SEO : optimisation pour référencement Google.
+- Sécurité : certificat SSL et protections contre les attaques courantes.
+- Performances : temps de chargement rapide même avec connexion mobile faible.
+4️⃣ Logistique et intégrations
+- Livraison : partenariats avec des transporteurs locaux.
+- Messagerie : intégration WhatsApp ou chat en direct.
+- Paiement local : API Wave/Orange Money.
+5️⃣ Charte graphique
+- Couleurs : à définir (suggestion : bleu foncé, gris métallique, vert).
+- Logo : style moderne rappelant l’automobile.
+6️⃣ Contenu initial à fournir
+- Liste des catégories de pièces.
+- 10–15 produits tests avec descriptions et photos.
+- Textes pour pages : À propos, Conditions générales, Politique de retour.
+7️⃣ Maintenance et évolutions
+- Support technique pendant 3 mois après mise en ligne.
+- Prévoir une évolution vers une application mobile une fois le concept validé.

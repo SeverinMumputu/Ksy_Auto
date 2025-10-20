@@ -1,0 +1,133 @@
+<!doctype html>
+
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Panier — KSY Auto Market</title> 
+  <link rel="stylesheet" href="Panier.css">
+</head>
+<body>
+ 
+<header>
+  <div class="container" role="banner">
+    <!-- LOGO inline SVG: pneu + clé + texte -->
+    <a class="logo" href="index.html" aria-label="KSY Auto Market - accueil">
+      <div class="brand-mark">KSY</div>
+      <div>
+        <span class="brand">KSY Auto <strong style="color:white">Market</strong></span>
+        <small>Pièces & accessoires — Auto / Moto</small>
+      </div>
+    </a>
+    <!-- Search 
+    <div class="search-bar" role="search" aria-label="Recherche produits">
+      <input type="search" placeholder="Rechercher une pièce, référence ou modèle (ex : embrayage, 307, 12345)" aria-label="Recherche" />
+      <button class="search-btn" aria-label="Lancer la recherche">Rechercher</button>
+    </div> -->
+    <!-- Desktop nav links -->
+    <ul class="nav-links" role="navigation" aria-label="Menu principal">
+      <li><a href="index.html" title="Accueil">Accueil</a></li>
+      <li><a href="Filtrage_Et_ProduitDetail.html" title="Produits">Produits</a></li>
+      <li><a href="categorie.html" title="Catalogue">Catalogue</a></li>
+      <li><a href="Promo_Et_Actus.html" title="Promotions">Promotions</a></li>
+      <li><a href="Contact.html" title="Contact">Contact</a></li>
+    </ul>
+    <!-- User & Cart actions -->
+    <div class="user-actions">
+      <!-- Compte -->
+      <a class="icon-btn" href="#" title="Mon compte" aria-label="Mon compte">
+        <!-- user svg -->
+        <svg class="icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true">
+          <circle cx="12" cy="8" r="3.2" fill="#FFD24A"/>
+          <path d="M4 20c0-4 4-7 8-7s8 3 8 7" fill="#ffffff" opacity="0.12"/>
+        </svg>
+      </a>
+      <!-- Panier -->
+      <a class="icon-btn cart-count" href="panier.html" title="Panier" aria-label="Voir le panier">
+        <!-- panier svg plus roues -->
+        <svg class="icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M3 3h2l1.6 9.6A2 2 0 0 0 8.6 15h8.8a2 2 0 0 0 2-1.6L21 6H6" fill="#FFD24A"/>
+          <circle cx="9" cy="19" r="1.6" fill="#0b1330"/>
+          <circle cx="18" cy="19" r="1.6" fill="#0b1330"/>
+          <path d="M16 6H6" stroke="#0b1330" stroke-width="0.8" opacity="0.12"/>
+        </svg>
+        <span class="cart-badge" id="cart-badge">0</span>
+      </a>
+         <!-- ====== NOUVEAU : Icône cœur (Favoris) ====== -->
+        <a class="icon-btn favorite-btn" href="#" title="Produits aimés" aria-label="Produits aimés" role="button">
+          <!-- SVG cœur inline - style contrôlable par CSS -->
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <path d="M12.1 21.35l-1.1-1.02C5.14 15.24 2 12.39 2 8.91 2 6.21 4.21 4 6.91 4c1.54 0 3.04.7 4.09 1.81C11.05 4.7 12.55 4 14.09 4 16.79 4 19 6.21 19 8.91c0 3.48-3.14 6.33-8.99 11.42l-1.91 1.12z"/>
+          </svg>
+        </a>
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <main>
+    <section id="cart-section" class="grid">
+      <div>
+        <div class="steps-wrap">
+          <div class="steps">
+            <div class="step" data-step="0"><span class="ico">1</span> Panier</div>
+            <div class="step" data-step="1"><span class="ico">2</span> Livraison</div>
+            <div class="step" data-step="2"><span class="ico">3</span> Paiement</div>
+            <div class="step" data-step="3"><span class="ico">4</span> Confirmation</div>
+          </div>
+          <div class="progress-bar" aria-hidden>
+            <div class="progress" style="width:0%"></div>
+          </div>
+        </div><h1>Mon panier</h1>
+    <div style="display:flex;gap:10px;margin:12px 0">
+      <button id="clear-cart" class="btn-ghost">Supprimer tous les produits</button>
+      <button id="continue-btn" class="btn-primary" style="width:auto;padding:10px 18px;">Continuer</button>
+    </div>
+
+    <div id="cart-container">
+      <!-- Cart items injected by JS (kept intact) -->
+    </div>
+
+  </div>
+
+   <!-- Cart items injected by JS (kept intact) -->
+  <aside class="cart-panel">
+    <h2>Récapitulatif</h2>
+    <div id="cart-summary" class="muted">—</div>
+    <div class="total-box">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div style="font-size:14px">Total estimé</div>
+        <div style="font-size:18px;font-weight:900">0 FCFA</div>
+      </div>
+      <div style="margin-top:10px">
+        <button class="btn-primary">Procéder au paiement</button>
+      </div>
+    </div>
+  </aside>
+</section>
+
+<!-- Checkout area (JS will open/close this block) -->
+<section id="checkout">
+  <div class="container" style="padding:0">
+    <div style="flex:1">
+      <div id="checkout-content"></div>
+      <div style="display:flex;gap:8px;margin-top:12px">
+        <button id="back-step" class="btn-ghost">Retour</button>
+        <button id="next-step" class="btn-primary" style="width:auto;">Suivant</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>  <!-- Toast root (JS uses it) -->  <div id="toast-root" aria-live="polite"></div>  <!-- Note: Je n'ai pas modifié la logique JavaScript fournie. Il suffit de remplacer le CSS/HTML en place par ce fichier.
+       Le script existant continuera d'injecter le contenu dynamique dans #cart-container et #checkout-content.
+
+  -->
+       <script src="Panier.js"></script>
+    </body>
+</html>

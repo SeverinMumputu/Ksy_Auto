@@ -1,0 +1,69 @@
+Analyse Site Ovoko
+Analyse approfondie du site Ovoko pour le développement de notre projet de vente de pièces détachées mécaniques
+1. Structure HTML
+En-tête (Header)
+Logo : lien vers la page d'accueil
+Barre de recherche : recherche de produits spécifiques
+Navigation principale : liens vers catégories de produits, offres spéciales, etc.
+Compte utilisateur : accès à l'espace personnel
+Panier : affichage du nombre d'articles et montant total
+Corps de la page (Main Content)
+Bannière principale : mise en avant des promotions ou nouveautés
+Filtres de produits : options pour affiner la recherche (marque, modèle, prix)
+Grille de produits : affichage des produits avec images, descriptions, prix
+Pagination : navigation entre pages de produits
+Pied de page (Footer)
+Informations légales : mentions légales, politique de confidentialité, conditions générales de vente
+Liens utiles : FAQ, contact, suivi de commande
+Réseaux sociaux : icônes menant aux profils sociaux
+2. Classes CSS recommandées
+Utilisation de classes descriptives : .product-card, .btn-primary, etc.
+Modularité : classes réutilisables pour boutons, cartes, modales
+Responsive design : media queries pour mobiles, tablettes, ordinateurs
+Exemple CSS
+.header, .footer {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+}
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.product-card {
+  width: 200px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+3. Comportements JavaScript
+Ajout au panier : mise à jour du nombre d'articles dans le panier
+Filtres dynamiques : filtrage des produits en temps réel
+Modales : fenêtres pour informations supplémentaires ou confirmations
+Exemple JS
+let cart = [];
+function addToCart(productId) {
+  cart.push(productId);
+  updateCartDisplay();
+}
+function updateCartDisplay() {
+  const cartCount = document.getElementById('cart-count');
+  cartCount.textContent = cart.length;
+}
+4. Reproduction et personnalisation
+1. Créer la structure HTML : <header>, <main>, <footer>
+2. Appliquer des styles CSS pour chaque élément avec des classes descriptives et responsive
+3. Ajouter des scripts JS pour l'interactivité (panier, filtres, modales)
+4. Intégrer le backend Node.js + MySQL pour gérer les données (produits, utilisateurs, commandes)
+Ce guide servira de référence pour le développement du site web de vente de pièces détachées mécaniques, en s'inspirant de la structure, du style et des fonctionnalités du site Ovoko.
